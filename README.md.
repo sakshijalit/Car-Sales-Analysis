@@ -1,0 +1,51 @@
+# Car Sales Analysis
+
+An end-to-end data analytics project exploring vehicle listings using Python, SQL, and Power BI.
+
+## Project Overview
+
+This project analyses vehicle manufacturers, listed prices, mileage, engine sizes, and fuel types to identify patterns and insights.
+
+## Tools & Technologies
+
+- Python
+- Pandas, NumPy
+- Matplotlib, Seaborn
+- SQL / MySQL
+- Power BI
+
+## Project Components
+
+- Data cleaning and preprocessing
+- Exploratory Data Analysis (EDA)
+- SQL queries and analysis
+- Interactive Power BI dashboard
+- Final project report
+
+## Dataset
+
+The cleaned dataset contains 49,988 vehicle records and 7 columns.
+
+- 12 duplicate records removed
+- No missing values
+- No duplicate records remaining
+
+## Key Findings
+
+- Total vehicle listings: 49,988
+- Average listed price: 13,829.11
+- Average mileage: 112,515.56
+- Average engine size: 1.77
+- Fuel categories: 3
+
+## Project Files
+
+- Python notebook
+- SQL analysis
+- Power BI dashboard
+- Cleaned dataset
+- PDF project report
+
+## Author
+
+Sakshi J Lalit
